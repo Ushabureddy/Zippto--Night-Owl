@@ -1,0 +1,9 @@
+issue,rows_affected,fix,rows_before,rows_after
+"Duplicate order_ids (same order twice, some copies via both systems with different timestamp format/city spelling)",3702,"Normalise timestamp+city first, then keep 1 row per order_id",340249.0,336547.0
+UTC timestamps (legacy_pos rows end in 'Z'; app rows are IST),102224,Add 5h30m to legacy_pos rows. Matters for the 00:00-04:00 window.,,
+"...of which would be mis-bucketed if left as-is (night in IST but not in UTC, or the reverse)",17710,Resolved by the IST conversion,,
+City spellings (13 variants -> 4 cities),102359,"Map BLR/Bangalore/bengaluru, Bombay/mumbai, Gurgaon/gurugram, Hyd/hyderabad to canonical names",,
+"Test orders (is_test=True, customer C_TEST_QA, gmv Rs 1)",900,Drop,,
+"Refunds stored as separate negative rows (-R suffix, status REFUNDED, later timestamp, mostly partial)",10005,Linked to parent order_id; attributed to the parent's time/night flag; not counted as orders,,
+Cancelled orders (no delivery time),8661,Excluded from delivered-order analysis,,
+"Delivered, non-test, de-duplicated parent orders = analysis base",316981,-,,316981.0

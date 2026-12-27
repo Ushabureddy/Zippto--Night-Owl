@@ -1,0 +1,5 @@
+data/
+zippto.duckdb
+__pycache__/
+*.pyc
+out/order_econ.parquet
