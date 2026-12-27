@@ -1,6 +1,6 @@
 # Zippto Night Owl: are late-night orders making or losing money?
 
-**Analyst:** Ushh · **Repo:** [PASTE GITHUB LINK] · **Live dashboard:** [PASTE STREAMLIT LINK]
+**Analyst**: UshaSri Lakshmi Bureddy · **Repo:** https://github.com/Ushabureddy/Zippto--Night-Owl · **Live dashboard:** https://zippto--night-owl-pnbux68d4pyxbntvbs6lyw.streamlit.app/
 
 **Summary.** A night order earns about Rs 49 before the fixed night-store cost. The stores cost about Rs 70 per order, so each night order ends up losing Rs 21.5 (about Rs 0.63M in total over 8 weeks). Free delivery brought in extra orders at first, but the effect fades to zero by week 8 and each night order gives up Rs 25. So the CFO is right about the current numbers and Growth is right that people do order at night. To me the problem is the fixed cost and the pricing, not the idea of night delivery.
 
