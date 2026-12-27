@@ -1,6 +1,6 @@
 # Zippto Night Owl: are late-night orders making or losing money?
 
-**Analyst**: UshaSri Lakshmi Bureddy · **Repo:** https://github.com/Ushabureddy/Zippto--Night-Owl · **Live dashboard:** https://zippto--night-owl-pnbux68d4pyxbntvbs6lyw.streamlit.app/
+**Analyst:** UshaSri Lakshmi Bureddy · **Repo:** https://github.com/Ushabureddy/Zippto--Night-Owl · **Live dashboard:** https://zippto--night-owl-pnbux68d4pyxbntvbs6lyw.streamlit.app/
 
 **Summary.** A night order earns about Rs 49 before the fixed night-store cost. The stores cost about Rs 70 per order, so each night order ends up losing Rs 21.5 (about Rs 0.63M in total over 8 weeks). Free delivery brought in extra orders at first, but the effect fades to zero by week 8 and each night order gives up Rs 25. So the CFO is right about the current numbers and Growth is right that people do order at night. To me the problem is the fixed cost and the pricing, not the idea of night delivery.
 
@@ -54,9 +54,6 @@ The numbers are in `out/experiment.json`.
 - **Novelty.** The lift by week is +36.6%, +27.2%, +12.0%, +14.4%, +10.2%, +12.5%, +7.5% and then about 0% in week 8. It drops by about 4.3 points a week (p=0.002). The 14.9% is an average of an effect that is fading, so the long-run lift could be close to zero.
 - **Could I be wrong?** Yes. It is one test with eight weekly points. The fade looks like novelty wearing off, but it could also be stock or rider limits. The NIGHT15 promo is used in both groups (about 18% of orders), so what I measured is a free delivery vs a Rs 25 fee, not an incentive vs nothing.
 
-```{=openxml}
-<w:p><w:r><w:br w:type="page"/></w:r></w:p>
-```
 ## 5. CFO memo
 **To:** CFO · **Re:** Night delivery (00:00 to 04:00) · **Recommendation:** stop the free-delivery waiver now, and cut night stores in Gurugram and Hyderabad. Keep nights in Bengaluru and Mumbai.
 
@@ -70,9 +67,6 @@ The numbers are in `out/experiment.json`.
 
 **Risks.** Orders may not move to fewer stores, and longer delivery times would hurt the on-time advantage. The experiment is one 8-week window, so the fade could continue or level off. Refunds are higher at night (2.7% vs 1.8%) and I did not deduct them from margin. If they are fully lost, night falls by about Rs 13 and day by about Rs 10 per order. Stopping nights completely would lose about 17% of orders and the repeat customers.
 
-```{=openxml}
-<w:p><w:r><w:br w:type="page"/></w:r></w:p>
-```
 ## 6. How I used AI
 - **Where it helped:** looking over the messy columns, drafting the cleaning SQL, and writing the experiment script and dashboard code.
 - **How I checked it:** I recalculated Q1, Q3, Q5 and Q6 in a separate pandas script. I checked that no night orders exist before launch after the UTC fix. I also compared row counts before and after each cleaning step.
